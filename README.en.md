@@ -14,7 +14,7 @@ I turn business ideas into working websites, connecting interfaces, catalogs, in
 | [Sandalias Colombia](https://sandaliascolombia.com.co/) | Multibrand footwear e-commerce | Categories, product variations, product pages and shopping cart; my developer credit appears on the website. |
 | [Route Store CTG](https://routestorectg.com/) | Cycling equipment storefront | Brand collections, product options, search and shopping flow. My work includes Shopify/Liquid customization and conversion tracking. |
 | [HYAM Food](https://hyamfood.com/) | Restaurant website | Menu sections, gallery and WhatsApp order links. [Public source code](https://github.com/danielfernandezb/hyam-web). |
-| [SupremeShop](https://paleturquoise-llama-938112.hostingersite.com/) | Sneaker catalog | Brand filters, search, sizes, prices and availability. Preview hosted on a Hostinger subdomain. |
+| [SupremeShop](https://supremeshop.online/) | Sneaker catalog | Brand filters, search, sizes, prices and availability. |
 
 **My role:** end-to-end website development. Platform services, libraries and third-party tools remain credited to their authors. Commercial source code and private business data are not exposed.
 
